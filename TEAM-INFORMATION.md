@@ -1,5 +1,5 @@
 
-                  Sl.No   NAME	              Roll No      USN NO.
+               Sl.No      NAME	              Roll No      USN NO.
                  01	Tanuja	                  2601	     01fe26bcv064
                  02	Abhishek	              2602	     01fe26bcv065
                  03	Pallavi	                  2612	     01fe26bcv075
